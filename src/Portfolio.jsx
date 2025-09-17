@@ -1,5 +1,21 @@
 import { useState } from 'react';
 import Profile from './assets/Mee.jpg'
+import React from './assets/react-logo.png'
+import TypeScript from './assets/typescript.png'
+import Tailwind from './assets/tailwindcss.png'
+import Nextjs from './assets/nextjs.png'
+import JavaScript from './assets/js.png'
+import Redux from './assets/redux.png'
+import Nodejs from './assets/nodejs.png'
+import Expressjs from './assets/express-js.png'
+import Mongo from './assets/mongodb.png'
+import Git from './assets/git.png'
+import Figma from './assets/figma.png'
+import Graphql from './assets/graphql.png'
+import Postman from './assets/postman.png'
+import Resume from "./assets/resume.pdf"
+import Trivo from './assets/trivo.png'
+import Spotify from './assets/spotify.png'
 
 // Icon components
 const SunIcon = () => (
@@ -71,31 +87,32 @@ export default function App() {
 
 const handleResumeDownload = () => {
   const link = document.createElement("a");
-  link.href = "/resume.pdf"; // path inside public/
-  link.download = "Javid Ibrahim's Resume.pdf"; // optional: custom file name
+  link.href = Resume;
+  link.download = "Javid Ibrahim's Resume.pdf"; 
   link.click();
 };
 
 
+
 const skills = {
   Frontend: [
-    { name: 'React', image: '/react-logo.png' },
-    { name: 'TypeScript', image: '/typescript.png' },
-    { name: 'Tailwind CSS', image: '/tailwindcss.png' },
-    { name: 'Next.js', image: '/nextjs.png' },
-    { name: 'JavaScript', image: '/js.png' },
-    { name: 'Redux', image: '/redux.png' },
+    { name: 'React', image: React },
+    { name: 'TypeScript', image: TypeScript },
+    { name: 'Tailwind CSS', image: Tailwind },
+    { name: 'Next.js', image: Nextjs },
+    { name: 'JavaScript', image: JavaScript },
+    { name: 'Redux', image: Redux },
   ],
   Backend: [
-    { name: 'Node.js', image: '/nodejs.png' },
-    { name: 'Express', image: '/express-js.png' },
-    { name: 'MongoDB', image: '/mongodb.png' },
+    { name: 'Node.js', image: Nodejs },
+    { name: 'Express', image: Expressjs },
+    { name: 'MongoDB', image: Mongo },
   ],
   Tools: [
-    { name: 'Git', image: '/git.png' },
-    { name: 'Figma', image: '/figma.png' },
-    { name: 'GraphQL', image: '/graphql.png' },
-    { name: 'Postman', image: '/postman.png' },
+    { name: 'Git', image: Git },
+    { name: 'Figma', image: Figma },
+    { name: 'GraphQL', image: Graphql },
+    { name: 'Postman', image: Postman },
   ],
 };
 
@@ -103,14 +120,14 @@ const skills = {
   const projects = [
     {
       title: 'Employee Portal',
-      image: '/trivo.png',
+      image: Trivo,
       description: 'Developed an Employee Portal as part of a team project, focusing on designing the database and backend APIs, which streamlined employee management and improved collaboration across the organization.',
       github: 'https://github.com/Javidcp/trivo_client',
       demo: 'https://trivo-solution.vercel.app/'
     },
     {
       title: 'Musical App',
-      image: '/spotify.png',
+      image: Spotify,
       description: 'Developed a music app with features like music streaming, playlist management, and user authentication, providing an interactive and seamless audio experience.',
       github: 'https://github.com/Javidcp/spotify-clone-project ',
       demo: 'https://spotify-clone-project-zeta.vercel.app/'
