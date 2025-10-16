@@ -16,6 +16,7 @@ import Postman from './assets/postman.png'
 import Resume from "./assets/resume.pdf"
 import Trivo from './assets/trivo.png'
 import Spotify from './assets/spotify.png'
+import Cloudinary from './assets/cloudinary.png'
 
 // Icon components
 const SunIcon = () => (
@@ -113,6 +114,7 @@ const skills = {
     { name: 'Figma', image: Figma },
     { name: 'GraphQL', image: Graphql },
     { name: 'Postman', image: Postman },
+    { name: 'Cloudinary', image: Cloudinary },
   ],
 };
 
